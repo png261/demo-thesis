@@ -44,5 +44,7 @@ module "website_image_bucket" {
     Project     = var.project_name
     Environment = var.environment
     Purpose     = "website-image-storage"
+    ManagedBy   = "ManualConsoleDrift"
+    ThesisScope = "manual-drift-created-after-deploy"
   })
 }
